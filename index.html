@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/sudoku/assets/icon-Cv8xa4dF.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sudoku</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1&icon_names=add,backspace,check,close,edit,keyboard_arrow_down,redo,undo" rel="stylesheet" />
+    <script type="module" crossorigin src="/sudoku/assets/index-ju4OScwy.js"></script>
+    <link rel="stylesheet" crossorigin href="/sudoku/assets/index-D9QcoDBx.css">
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-container">
+        <div id="sudoku-grid"></div>
+        <div id="controls">
+          <div id="actions-container">
+            <div id="actions-info">
+              <p id="difficulty-text"></p>
+              <p id="time-spent">00:00</p>
+            </div>
+            <div id="actions">
+              <button title="Desfazer" data-action="undo"><span class="material-symbols-outlined">undo</span></button>
+              <button title="Refazer" data-action="redo"><span class="material-symbols-outlined">redo</span></button>
+              <button title="Remover" data-action="remove"><span class="material-symbols-outlined">backspace</span></button>
+              <button title="Anotar" data-action="change-mode"><span class="material-symbols-outlined">edit</span></button>
+            </div>
+          </div>
+          <div id="numpad">
+            <button data-value="1"><span>1</span><span class="material-symbols-outlined">check</span></button>
+            <button data-value="2"><span>2</span><span class="material-symbols-outlined">check</span></button>
+            <button data-value="3"><span>3</span><span class="material-symbols-outlined">check</span></button>
+            <button data-value="4"><span>4</span><span class="material-symbols-outlined">check</span></button>
+            <button data-value="5"><span>5</span><span class="material-symbols-outlined">check</span></button>
+            <button data-value="6"><span>6</span><span class="material-symbols-outlined">check</span></button>
+            <button data-value="7"><span>7</span><span class="material-symbols-outlined">check</span></button>
+            <button data-value="8"><span>8</span><span class="material-symbols-outlined">check</span></button>
+            <button data-value="9"><span>9</span><span class="material-symbols-outlined">check</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="extra-actions">
+        <div class="dropdown-container">
+          <button id="more-actions-button" class="secondary icon">
+            <span>Mais</span>
+            <span class="material-symbols-outlined">keyboard_arrow_down</span>
+          </button>
+          <div class="dropdown top">
+            <button data-action="complete-candidates">Completar Candidatos</button>
+            <button data-action="restart">Recomeçar</button>
+            <button data-action="solve">Resolver</button>
+          </div>
+        </div>
+        <div class="dropdown-container">
+          <button id="new-game-button">
+            Novo Jogo
+          </button>
+          <div class="dropdown top">
+            <button data-difficulty="easy">Fácil</button>
+            <button data-difficulty="medium">Médio</button>
+            <button data-difficulty="hard">Difícil</button>
+            <button data-difficulty="extreme">Extremo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="popup">
+      <p></p>
+    </div>
+  </body>
+</html>
